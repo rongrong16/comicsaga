@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "535966438908",
+    "project_id": "comic-saga-2cc5a",
+    "storage_bucket": "comic-saga-2cc5a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535966438908:android:10a13d432b2f7205334e79",
+        "android_client_info": {
+          "package_name": "com.example.mangago"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3ylOdyp3X7tGHhnCcHcK-iI1EftB8u-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
